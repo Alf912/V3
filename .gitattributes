@@ -1,0 +1,6 @@
+cpp_project/appdata/il2cpp-functions.h filter=lfs diff=lfs merge=lfs -text
+dump.cs filter=lfs diff=lfs merge=lfs -text
+generics_dump.txt filter=lfs diff=lfs merge=lfs -text
+il2cpp-functions.h filter=lfs diff=lfs merge=lfs -text
+il2cpp.h filter=lfs diff=lfs merge=lfs -text
+script.json filter=lfs diff=lfs merge=lfs -text

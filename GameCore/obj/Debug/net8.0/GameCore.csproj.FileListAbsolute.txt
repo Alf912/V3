@@ -1,0 +1,12 @@
+/workspaces/V3/GameCore/bin/Debug/net8.0/GameCore.deps.json
+/workspaces/V3/GameCore/bin/Debug/net8.0/GameCore.dll
+/workspaces/V3/GameCore/bin/Debug/net8.0/GameCore.pdb
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.AssemblyInfoInputs.cache
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.AssemblyInfo.cs
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.csproj.CoreCompileInputs.cache
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.sourcelink.json
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.dll
+/workspaces/V3/GameCore/obj/Debug/net8.0/refint/GameCore.dll
+/workspaces/V3/GameCore/obj/Debug/net8.0/GameCore.pdb
+/workspaces/V3/GameCore/obj/Debug/net8.0/ref/GameCore.dll

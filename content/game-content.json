@@ -1,0 +1,22 @@
+{
+  "players": [
+    { "id": "p-north-01", "name": "North Striker", "attack": 30, "defense": 24, "fitness": 100 },
+    { "id": "p-north-02", "name": "Harbor Guard", "attack": 18, "defense": 34, "fitness": 100 },
+    { "id": "p-north-03", "name": "Riverside Runner", "attack": 26, "defense": 20, "fitness": 96 }
+  ],
+  "teams": [
+    {
+      "id": "team-harbor",
+      "name": "Harbor United",
+      "squad": [ "p-north-01", "p-north-02" ],
+      "bench": [ "p-north-03" ],
+      "reserved": []
+    }
+  ],
+  "matches": [
+    { "id": "match-riverside-01", "opponentName": "Riverside FC", "opponentRating": 35, "experienceReward": 50, "coinReward": 25 }
+  ],
+  "competitions": [
+    { "id": "season-01", "name": "Opening Season", "type": "Season", "matchIds": [ "match-riverside-01" ] }
+  ]
+}
