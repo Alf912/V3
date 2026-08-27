@@ -1,0 +1,320 @@
+.class public final Lcom/google/android/gms/internal/ads/zzhma;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@24.9.0"
+
+
+# instance fields
+.field private zza:Lcom/google/android/gms/internal/ads/zzhmk;
+    .annotation runtime Ljavax/annotation/Nullable;
+    .end annotation
+.end field
+
+.field private zzb:Lcom/google/android/gms/internal/ads/zzhyg;
+    .annotation runtime Ljavax/annotation/Nullable;
+    .end annotation
+.end field
+
+.field private zzc:Ljava/lang/Integer;
+    .annotation runtime Ljavax/annotation/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    iput-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzb:Lcom/google/android/gms/internal/ads/zzhyg;
+
+    iput-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    return-void
+.end method
+
+.method synthetic constructor <init>([B)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzb:Lcom/google/android/gms/internal/ads/zzhyg;
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zza(Lcom/google/android/gms/internal/ads/zzhmk;)Lcom/google/android/gms/internal/ads/zzhma;
+    .registers 2
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    return-object p0
+.end method
+
+.method public final zzb(Lcom/google/android/gms/internal/ads/zzhyg;)Lcom/google/android/gms/internal/ads/zzhma;
+    .registers 2
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzb:Lcom/google/android/gms/internal/ads/zzhyg;
+
+    return-object p0
+.end method
+
+.method public final zzc(Ljava/lang/Integer;)Lcom/google/android/gms/internal/ads/zzhma;
+    .registers 2
+    .param p1    # Ljava/lang/Integer;
+        .annotation runtime Ljavax/annotation/Nullable;
+        .end annotation
+    .end param
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    return-object p0
+.end method
+
+.method public final zzd()Lcom/google/android/gms/internal/ads/zzhmb;
+    .registers 8
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/GeneralSecurityException;
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    if-eqz v0, :cond_af
+
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzb:Lcom/google/android/gms/internal/ads/zzhyg;
+
+    if-eqz v1, :cond_af
+
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zzc()I
+
+    move-result v2
+
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/ads/zzhyg;->zzd()I
+
+    move-result v1
+
+    if-ne v2, v1, :cond_a7
+
+    .line 2
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zza()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_25
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    if-eqz v0, :cond_1d
+
+    goto :goto_25
+
+    .line 13
+    :cond_1d
+    new-instance p0, Ljava/security/GeneralSecurityException;
+
+    const-string v0, "Cannot create key without ID requirement with parameters with ID requirement"
+
+    invoke-direct {p0, v0}, Ljava/security/GeneralSecurityException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    .line 2
+    :cond_25
+    :goto_25
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    .line 3
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zza()Z
+
+    move-result v0
+
+    if-nez v0, :cond_3a
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    if-nez v0, :cond_32
+
+    goto :goto_3a
+
+    .line 12
+    :cond_32
+    new-instance p0, Ljava/security/GeneralSecurityException;
+
+    const-string v0, "Cannot create key with ID requirement with parameters without ID requirement"
+
+    invoke-direct {p0, v0}, Ljava/security/GeneralSecurityException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    .line 3
+    :cond_3a
+    :goto_3a
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    .line 4
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zzf()Lcom/google/android/gms/internal/ads/zzhmj;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/google/android/gms/internal/ads/zzhmj;->zzd:Lcom/google/android/gms/internal/ads/zzhmj;
+
+    if-ne v0, v1, :cond_48
+
+    .line 5
+    sget-object v0, Lcom/google/android/gms/internal/ads/zzhkh;->zza:Lcom/google/android/gms/internal/ads/zzhye;
+
+    :goto_46
+    move-object v4, v0
+
+    goto :goto_9a
+
+    :cond_48
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    .line 6
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zzf()Lcom/google/android/gms/internal/ads/zzhmj;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/google/android/gms/internal/ads/zzhmj;->zzc:Lcom/google/android/gms/internal/ads/zzhmj;
+
+    if-eq v0, v1, :cond_8f
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    .line 7
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zzf()Lcom/google/android/gms/internal/ads/zzhmj;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/google/android/gms/internal/ads/zzhmj;->zzb:Lcom/google/android/gms/internal/ads/zzhmj;
+
+    if-ne v0, v1, :cond_5d
+
+    goto :goto_8f
+
+    .line 8
+    :cond_5d
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    .line 9
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhmk;->zzf()Lcom/google/android/gms/internal/ads/zzhmj;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/google/android/gms/internal/ads/zzhmj;->zza:Lcom/google/android/gms/internal/ads/zzhmj;
+
+    if-ne v0, v1, :cond_72
+
+    .line 12
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    .line 10
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/google/android/gms/internal/ads/zzhkh;->zzb(I)Lcom/google/android/gms/internal/ads/zzhye;
+
+    move-result-object v0
+
+    goto :goto_46
+
+    .line 9
+    :cond_72
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    .line 11
+    invoke-virtual {p0}, Lcom/google/android/gms/internal/ads/zzhmk;->zzf()Lcom/google/android/gms/internal/ads/zzhmj;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v1, "Unknown HmacParameters.Variant: "
+
+    invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 7
+    :cond_8f
+    :goto_8f
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    .line 8
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/google/android/gms/internal/ads/zzhkh;->zza(I)Lcom/google/android/gms/internal/ads/zzhye;
+
+    move-result-object v0
+
+    goto :goto_46
+
+    .line 5
+    :goto_9a
+    new-instance v1, Lcom/google/android/gms/internal/ads/zzhmb;
+
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/zzhma;->zza:Lcom/google/android/gms/internal/ads/zzhmk;
+
+    iget-object v3, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzb:Lcom/google/android/gms/internal/ads/zzhyg;
+
+    iget-object v5, p0, Lcom/google/android/gms/internal/ads/zzhma;->zzc:Ljava/lang/Integer;
+
+    const/4 v6, 0x0
+
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/internal/ads/zzhmb;-><init>(Lcom/google/android/gms/internal/ads/zzhmk;Lcom/google/android/gms/internal/ads/zzhyg;Lcom/google/android/gms/internal/ads/zzhye;Ljava/lang/Integer;[B)V
+
+    return-object v1
+
+    .line 2
+    :cond_a7
+    new-instance p0, Ljava/security/GeneralSecurityException;
+
+    const-string v0, "Key size mismatch"
+
+    invoke-direct {p0, v0}, Ljava/security/GeneralSecurityException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    .line 1
+    :cond_af
+    new-instance p0, Ljava/security/GeneralSecurityException;
+
+    const-string v0, "Cannot build without parameters and/or key material"
+
+    invoke-direct {p0, v0}, Ljava/security/GeneralSecurityException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

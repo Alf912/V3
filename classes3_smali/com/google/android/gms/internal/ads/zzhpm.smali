@@ -1,0 +1,29 @@
+.class public final Lcom/google/android/gms/internal/ads/zzhpm;
+.super Lcom/google/android/gms/internal/ads/zzibl;
+.source "com.google.android.gms:play-services-ads@@24.9.0"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzidd;
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method synthetic constructor <init>([B)V
+    .registers 2
+
+    .line 1
+    invoke-static {}, Lcom/google/android/gms/internal/ads/zzhpn;->zzd()Lcom/google/android/gms/internal/ads/zzhpn;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzibl;-><init>(Lcom/google/android/gms/internal/ads/zzibr;)V
+
+    return-void
+.end method

@@ -1,0 +1,47 @@
+.class public final Lcom/google/android/gms/internal/ads/zzhpq;
+.super Lcom/google/android/gms/internal/ads/zzibl;
+.source "com.google.android.gms:play-services-ads@@24.9.0"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzidd;
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method synthetic constructor <init>([B)V
+    .registers 2
+
+    .line 1
+    invoke-static {}, Lcom/google/android/gms/internal/ads/zzhpr;->zzi()Lcom/google/android/gms/internal/ads/zzhpr;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzibl;-><init>(Lcom/google/android/gms/internal/ads/zzibr;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zza(Lcom/google/android/gms/internal/ads/zzian;)Lcom/google/android/gms/internal/ads/zzhpq;
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/gms/internal/ads/zzibl;->zzbg()V
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzhpq;->zza:Lcom/google/android/gms/internal/ads/zzibr;
+
+    .line 2
+    check-cast v0, Lcom/google/android/gms/internal/ads/zzhpr;
+
+    invoke-virtual {v0, p1}, Lcom/google/android/gms/internal/ads/zzhpr;->zzh(Lcom/google/android/gms/internal/ads/zzian;)V
+
+    return-object p0
+.end method
